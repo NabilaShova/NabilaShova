@@ -2,7 +2,7 @@
 
 # Nabila Shova
 
-**MSc Data Science** · Software engineering background
+**MSc @Data Science** · **SWE @SAMSUNG**
 
 Practical applications across the stack — from early PHP/SQL systems to modern TypeScript web apps with structured data models and admin analytics.
 
