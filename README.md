@@ -20,6 +20,8 @@ Practical applications across the stack — from early PHP/SQL systems to modern
 
 ## Focus
 
+<img src="./assets/focus.svg" alt="Focus areas: Data Science, Software engineering, Clear delivery" width="880" />
+
 | Area | What I work on |
 | --- | --- |
 | **Data Science** | MSc coursework and analytical problem-solving |
@@ -30,7 +32,9 @@ Practical applications across the stack — from early PHP/SQL systems to modern
 
 ## Skills
 
-Evidence from **public** repositories only.
+Evidence from **public** repositories only. The chart below counts coverage across the four featured projects — not a proficiency score.
+
+<img src="./assets/skills.svg" alt="Featured-project skill coverage bars" width="880" />
 
 <p>
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
@@ -51,6 +55,8 @@ Evidence from **public** repositories only.
   <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
 </p>
 
+<img src="./assets/stack.svg" alt="Public stack map: languages, frameworks, data, practice" width="880" />
+
 | Area | Tools |
 | --- | --- |
 | Languages | TypeScript, PHP, SQL, HTML/CSS, C++ |
@@ -63,39 +69,37 @@ Evidence from **public** repositories only.
 
 ## Featured projects
 
-Public repositories, ordered for recruiters scanning the profile.
+Public repositories only, ordered for recruiters scanning the profile.
+
+<img src="./assets/projects.svg" alt="Featured project layout: Blood Network, FIFA, FRIENDS, Next Ventures" width="880" />
 
 <table>
   <tr>
-    <td width="28%"><strong><a href="https://github.com/NabilaShova/Blood-Network">Blood Network</a></strong></td>
+    <td width="8%" align="center"><strong>01</strong></td>
+    <td width="28%"><strong><a href="https://github.com/NabilaShova/Blood-Network">Blood Network</a></strong><br /><img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" alt="PHP" /> <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" /></td>
     <td>
       PHP blood-donation network connecting donors and users, with member and admin flows. Contact is manual (no real-time messaging), per the project scope.
-      <br /><br />
-      <code>PHP</code> · <code>HTML/CSS</code> · <code>MySQL</code>
     </td>
   </tr>
   <tr>
-    <td><strong><a href="https://github.com/NabilaShova/fifa2">FIFA World Cup 2018</a></strong></td>
+    <td align="center"><strong>02</strong></td>
+    <td><strong><a href="https://github.com/NabilaShova/fifa2">FIFA World Cup 2018</a></strong><br /><img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white" alt="Laravel" /> <img src="https://img.shields.io/badge/Vue-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white" alt="Vue" /></td>
     <td>
       Laravel learning project with a sample MySQL database for teams, players, matches, and stadiums.
-      <br /><br />
-      <code>PHP</code> · <code>Laravel</code> · <code>MySQL</code> · <code>Vue</code>
     </td>
   </tr>
   <tr>
-    <td><strong><a href="https://github.com/NabilaShova/FRIENDS-Merchandise-BD">FRIENDS Merchandise BD</a></strong></td>
+    <td align="center"><strong>03</strong></td>
+    <td><strong><a href="https://github.com/NabilaShova/FRIENDS-Merchandise-BD">FRIENDS Merchandise BD</a></strong><br /><img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" /> <img src="https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white" alt="Prisma" /></td>
     <td>
       Full-stack merchandise storefront with admin tooling for products, orders, coupons, and analytics (revenue, AOV, payment split, top products).
-      <br /><br />
-      <code>Next.js</code> · <code>TypeScript</code> · <code>Prisma</code> · <code>PostgreSQL</code> · <code>Tailwind</code>
     </td>
   </tr>
   <tr>
-    <td><strong><a href="https://github.com/NabilaShova/Next-Ventures">Next Ventures</a></strong></td>
+    <td align="center"><strong>04</strong></td>
+    <td><strong><a href="https://github.com/NabilaShova/Next-Ventures">Next Ventures</a></strong><br /><img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" /> <img src="https://img.shields.io/badge/WIP-475569?style=flat-square" alt="Work in progress" /></td>
     <td>
       SaaS marketing platform with admin analytics and lead tracking. Work-in-progress product shell (keyword chat, not a trained ML backend).
-      <br /><br />
-      <code>Next.js</code> · <code>TypeScript</code> · <code>Prisma</code> · <code>PostgreSQL</code>
     </td>
   </tr>
 </table>

@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="168" viewBox="0 0 880 168" role="img" aria-labelledby="focusTitle focusDesc">
+  <title id="focusTitle">Focus areas</title>
+  <desc id="focusDesc">Data Science, Software Engineering, and Clear Delivery</desc>
+  <style>
+    .panel { fill: #f6f8fa; stroke: #d0d7de; stroke-width: 1; }
+    .accent1 { fill: #2563eb; }
+    .accent2 { fill: #0f766e; }
+    .accent3 { fill: #475569; }
+    .label { fill: #1f2328; font-family: -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif; font-size: 15px; font-weight: 650; }
+    .sub { fill: #656d76; font-family: -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif; font-size: 12px; }
+    @media (prefers-color-scheme: dark) {
+      .panel { fill: #161b22; stroke: #30363d; }
+      .label { fill: #e6edf3; }
+      .sub { fill: #8b949e; }
+    }
+  </style>
+  <rect class="panel" x="0.5" y="0.5" width="279" height="167" rx="12"/>
+  <rect class="accent1" x="18" y="22" width="36" height="6" rx="3"/>
+  <text class="label" x="18" y="58">Data Science</text>
+  <text class="sub" x="18" y="84">MSc coursework and</text>
+  <text class="sub" x="18" y="102">analytical problem-solving</text>
+
+  <rect class="panel" x="300.5" y="0.5" width="279" height="167" rx="12"/>
+  <rect class="accent2" x="318" y="22" width="36" height="6" rx="3"/>
+  <text class="label" x="318" y="58">Software engineering</text>
+  <text class="sub" x="318" y="84">Full-stack product work,</text>
+  <text class="sub" x="318" y="102">databases, and admin tooling</text>
+
+  <rect class="panel" x="600.5" y="0.5" width="279" height="167" rx="12"/>
+  <rect class="accent3" x="618" y="22" width="36" height="6" rx="3"/>
+  <text class="label" x="618" y="58">Clear delivery</text>
+  <text class="sub" x="618" y="84">Readable code, documented</text>
+  <text class="sub" x="618" y="102">setup, recruiter-friendly pages</text>
+</svg>

@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="280" viewBox="0 0 880 280" role="img" aria-labelledby="skillsTitle skillsDesc">
+  <title id="skillsTitle">Skill emphasis across featured public projects</title>
+  <desc id="skillsDesc">Bars show how many of the four featured public projects use each skill. Not a proficiency score.</desc>
+  <style>
+    .frame { fill: #f6f8fa; stroke: #d0d7de; stroke-width: 1; }
+    .title { fill: #1f2328; font-family: -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif; font-size: 14px; font-weight: 650; }
+    .note { fill: #656d76; font-family: -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif; font-size: 11px; }
+    .label { fill: #1f2328; font-family: -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif; font-size: 13px; font-weight: 550; }
+    .count { fill: #656d76; font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 12px; }
+    .track { fill: #eaeef2; }
+    .b1 { fill: #2563eb; }
+    .b2 { fill: #0f766e; }
+    .b3 { fill: #1d4ed8; }
+    .b4 { fill: #0e7490; }
+    .b5 { fill: #334155; }
+    .b6 { fill: #64748b; }
+    @media (prefers-color-scheme: dark) {
+      .frame { fill: #161b22; stroke: #30363d; }
+      .title { fill: #e6edf3; }
+      .note { fill: #8b949e; }
+      .label { fill: #e6edf3; }
+      .count { fill: #8b949e; }
+      .track { fill: #30363d; }
+    }
+  </style>
+
+  <rect class="frame" x="0.5" y="0.5" width="879" height="279" rx="12"/>
+  <text class="title" x="24" y="32">Featured-project coverage</text>
+  <text class="note" x="24" y="52">Bars = how many of the 4 featured public repos use this skill (not a proficiency rating)</text>
+
+  <!-- SQL / databases: 4/4 -->
+  <text class="label" x="24" y="88">SQL / databases</text>
+  <text class="count" x="820" y="88" text-anchor="end">4 / 4</text>
+  <rect class="track" x="24" y="96" width="832" height="12" rx="6"/>
+  <rect class="b1" x="24" y="96" width="832" height="12" rx="6"/>
+
+  <!-- Web UI: 4/4 -->
+  <text class="label" x="24" y="128">Web UI (HTML/CSS / Tailwind)</text>
+  <text class="count" x="820" y="128" text-anchor="end">4 / 4</text>
+  <rect class="track" x="24" y="136" width="832" height="12" rx="6"/>
+  <rect class="b2" x="24" y="136" width="832" height="12" rx="6"/>
+
+  <!-- PHP: 2/4 -->
+  <text class="label" x="24" y="168">PHP</text>
+  <text class="count" x="820" y="168" text-anchor="end">2 / 4</text>
+  <rect class="track" x="24" y="176" width="832" height="12" rx="6"/>
+  <rect class="b3" x="24" y="176" width="416" height="12" rx="6"/>
+
+  <!-- TypeScript / Next.js: 2/4 -->
+  <text class="label" x="24" y="208">TypeScript / Next.js</text>
+  <text class="count" x="820" y="208" text-anchor="end">2 / 4</text>
+  <rect class="track" x="24" y="216" width="832" height="12" rx="6"/>
+  <rect class="b4" x="24" y="216" width="416" height="12" rx="6"/>
+
+  <!-- Prisma: 2/4 -->
+  <text class="label" x="24" y="248">Prisma</text>
+  <text class="count" x="820" y="248" text-anchor="end">2 / 4</text>
+  <rect class="track" x="24" y="256" width="832" height="12" rx="6"/>
+  <rect class="b5" x="24" y="256" width="416" height="12" rx="6"/>
+</svg>

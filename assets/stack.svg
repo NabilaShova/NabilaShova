@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="190" viewBox="0 0 880 190" role="img" aria-labelledby="stackTitle stackDesc">
+  <title id="stackTitle">Public stack map</title>
+  <desc id="stackDesc">Languages, frameworks, and data layers used across featured public projects</desc>
+  <style>
+    .frame { fill: #f6f8fa; stroke: #d0d7de; stroke-width: 1; }
+    .heading { fill: #656d76; font-family: -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif; font-size: 11px; font-weight: 600; letter-spacing: 0.04em; }
+    .chip { fill: #ffffff; stroke: #d0d7de; stroke-width: 1; }
+    .chipText { fill: #1f2328; font-family: -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif; font-size: 12px; font-weight: 550; }
+    .line { stroke: #d0d7de; stroke-width: 1.5; fill: none; }
+    .dot { fill: #2563eb; }
+    @media (prefers-color-scheme: dark) {
+      .frame { fill: #161b22; stroke: #30363d; }
+      .heading { fill: #8b949e; }
+      .chip { fill: #0d1117; stroke: #30363d; }
+      .chipText { fill: #e6edf3; }
+      .line { stroke: #30363d; }
+      .dot { fill: #58a6ff; }
+    }
+  </style>
+
+  <rect class="frame" x="0.5" y="0.5" width="879" height="189" rx="12"/>
+
+  <text class="heading" x="28" y="34">LANGUAGES</text>
+  <rect class="chip" x="28" y="48" width="92" height="30" rx="8"/>
+  <text class="chipText" x="74" y="67" text-anchor="middle">TypeScript</text>
+  <rect class="chip" x="130" y="48" width="56" height="30" rx="8"/>
+  <text class="chipText" x="158" y="67" text-anchor="middle">PHP</text>
+  <rect class="chip" x="196" y="48" width="52" height="30" rx="8"/>
+  <text class="chipText" x="222" y="67" text-anchor="middle">SQL</text>
+  <rect class="chip" x="258" y="48" width="52" height="30" rx="8"/>
+  <text class="chipText" x="284" y="67" text-anchor="middle">C++</text>
+  <rect class="chip" x="320" y="48" width="92" height="30" rx="8"/>
+  <text class="chipText" x="366" y="67" text-anchor="middle">HTML/CSS</text>
+
+  <path class="line" d="M74 78 v18 H440 v18"/>
+  <circle class="dot" cx="440" cy="114" r="3"/>
+
+  <text class="heading" x="28" y="118">FRAMEWORKS</text>
+  <rect class="chip" x="28" y="132" width="72" height="30" rx="8"/>
+  <text class="chipText" x="64" y="151" text-anchor="middle">Next.js</text>
+  <rect class="chip" x="110" y="132" width="72" height="30" rx="8"/>
+  <text class="chipText" x="146" y="151" text-anchor="middle">Laravel</text>
+  <rect class="chip" x="192" y="132" width="52" height="30" rx="8"/>
+  <text class="chipText" x="218" y="151" text-anchor="middle">Vue</text>
+  <rect class="chip" x="254" y="132" width="68" height="30" rx="8"/>
+  <text class="chipText" x="288" y="151" text-anchor="middle">Prisma</text>
+  <rect class="chip" x="332" y="132" width="78" height="30" rx="8"/>
+  <text class="chipText" x="371" y="151" text-anchor="middle">Tailwind</text>
+
+  <text class="heading" x="500" y="34">DATA</text>
+  <rect class="chip" x="500" y="48" width="96" height="30" rx="8"/>
+  <text class="chipText" x="548" y="67" text-anchor="middle">PostgreSQL</text>
+  <rect class="chip" x="606" y="48" width="68" height="30" rx="8"/>
+  <text class="chipText" x="640" y="67" text-anchor="middle">MySQL</text>
+
+  <text class="heading" x="500" y="118">PRACTICE</text>
+  <rect class="chip" x="500" y="132" width="68" height="30" rx="8"/>
+  <text class="chipText" x="534" y="151" text-anchor="middle">Docker</text>
+  <rect class="chip" x="578" y="132" width="48" height="30" rx="8"/>
+  <text class="chipText" x="602" y="151" text-anchor="middle">Git</text>
+  <rect class="chip" x="636" y="132" width="112" height="30" rx="8"/>
+  <text class="chipText" x="692" y="151" text-anchor="middle">Framer Motion</text>
+
+  <path class="line" d="M440 114 H500"/>
+</svg>
