@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="880" height="168" viewBox="0 0 880 168" role="img" aria-labelledby="focusTitle focusDesc">
   <title id="focusTitle">Focus areas</title>
-  <desc id="focusDesc">Data Science, Software Engineering, and Clear Delivery</desc>
+  <desc id="focusDesc">Data Science, Software Engineering, and Attention to detail</desc>
   <style>
     .panel { fill: #f6f8fa; stroke: #d0d7de; stroke-width: 1; }
     .accent1 { fill: #2563eb; }
@@ -28,7 +28,7 @@
 
   <rect class="panel" x="600.5" y="0.5" width="279" height="167" rx="12"/>
   <rect class="accent3" x="618" y="22" width="36" height="6" rx="3"/>
-  <text class="label" x="618" y="58">Clear delivery</text>
-  <text class="sub" x="618" y="84">Readable code, documented</text>
-  <text class="sub" x="618" y="102">setup, recruiter-friendly pages</text>
+  <text class="label" x="618" y="58">Attention to detail</text>
+  <text class="sub" x="618" y="84">Readable code and</text>
+  <text class="sub" x="618" y="102">documented setup</text>
 </svg>

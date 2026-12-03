@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="880" height="280" viewBox="0 0 880 280" role="img" aria-labelledby="skillsTitle skillsDesc">
   <title id="skillsTitle">Skill emphasis across featured public projects</title>
-  <desc id="skillsDesc">Bars show how many of the four featured public projects use each skill. Not a proficiency score.</desc>
+  <desc id="skillsDesc">Based on public repositories. Bars show coverage across the four featured projects.</desc>
   <style>
     .frame { fill: #f6f8fa; stroke: #d0d7de; stroke-width: 1; }
     .title { fill: #1f2328; font-family: -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif; font-size: 14px; font-weight: 650; }
@@ -26,7 +26,7 @@
 
   <rect class="frame" x="0.5" y="0.5" width="879" height="279" rx="12"/>
   <text class="title" x="24" y="32">Featured-project coverage</text>
-  <text class="note" x="24" y="52">Bars = how many of the 4 featured public repos use this skill (not a proficiency rating)</text>
+  <text class="note" x="24" y="52">Based on public repositories · bars = coverage across the 4 featured projects</text>
 
   <!-- SQL / databases: 4/4 -->
   <text class="label" x="24" y="88">SQL / databases</text>

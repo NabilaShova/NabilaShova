@@ -20,19 +20,19 @@ Practical applications across the stack — from early PHP/SQL systems to modern
 
 ## Focus
 
-<img src="./assets/focus.svg" alt="Focus areas: Data Science, Software engineering, Clear delivery" width="880" />
+<img src="./assets/focus.svg" alt="Focus areas: Data Science, Software engineering, Attention to detail" width="880" />
 
 | Area | What I work on |
 | --- | --- |
 | **Data Science** | MSc coursework and analytical problem-solving |
 | **Software engineering** | Full-stack product work, databases, and admin tooling |
-| **Clear delivery** | Readable code, documented setup, recruiter-friendly project pages |
+| **Attention to detail** | Readable code and documented setup |
 
 ---
 
 ## Skills
 
-Evidence from **public** repositories only. The chart below counts coverage across the four featured projects — not a proficiency score.
+Based on Public Repositories
 
 <img src="./assets/skills.svg" alt="Featured-project skill coverage bars" width="880" />
 
