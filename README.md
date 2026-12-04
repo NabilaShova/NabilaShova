@@ -69,7 +69,7 @@ Based on Public Repositories
 
 ## Featured projects
 
-Public repositories only, ordered for recruiters scanning the profile.
+Public repositories only.
 
 <img src="./assets/projects.svg" alt="Featured project layout: Blood Network, FIFA, FRIENDS, Next Ventures" width="880" />
 
